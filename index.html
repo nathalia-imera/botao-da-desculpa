@@ -163,7 +163,7 @@ h1{font:var(--ftw) var(--fts)/1.15 var(--ft);margin:8px 0 4px;text-align:center;
 .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--pink),var(--red));width:0;transition:width .6s}
 [data-skin=escuro] .bar i,[data-skin=pixel] .bar i{background:var(--red)}
 .row{display:flex;flex-wrap:wrap;gap:10px}
-#acts{display:grid;grid-auto-flow:column;grid-auto-columns:1fr}#acts[hidden]{display:none}#acts .btn{justify-content:center;text-align:center;padding:8px 10px;line-height:1.15}
+.machine #again{display:block;margin:26px auto 0}.machine #again[hidden]{display:none}
 .btn{font:var(--fuw) var(--us) var(--fu);min-height:44px;padding:8px 20px;border-radius:var(--rp);border:2px solid var(--edge);background:var(--blue);color:var(--ink);cursor:pointer;box-shadow:0 4px 0 var(--blued)}
 #again{background:var(--mint);box-shadow:0 4px 0 var(--mintd)}
 #say{display:inline-flex;align-items:center;gap:6px;background:var(--pink);box-shadow:0 4px 0 var(--pinkd)}
@@ -275,6 +275,7 @@ label{font-weight:700;display:block;margin-bottom:4px}
 <div class="stage">
   <div class="machine">
     <div class="box"><button id="go">Gerar desculpa</button></div>
+    <button class="btn" id="again" hidden>Outra!</button>
   </div>
   <div class="bubble" aria-live="polite">
     <p id="txt" class="wait"></p>
@@ -285,7 +286,6 @@ label{font-weight:700;display:block;margin-bottom:4px}
     <div class="row" id="acts" hidden>
       <button class="btn" id="say" hidden><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg><span id="sayl">Ouvir desculpa</span></button>
       <button class="btn" id="copy">Copiar desculpa</button>
-      <button class="btn" id="again">Outra!</button>
     </div>
     <p id="msg"></p>
   </div>
@@ -396,7 +396,7 @@ function render(){
   $("copy").textContent=t.copy;$("again").textContent=t.again;
   $("txt").textContent=S.cur||t.wait;
   $("txt").classList.toggle("wait",!S.cur);
-  $("meter").hidden=$("acts").hidden=!S.cur;
+  $("meter").hidden=$("acts").hidden=$("again").hidden=!S.cur;
   if(S.cur){
     const l=D.levels[CUTS.findIndex(c=>S.score<c)];
     $("mlabel").textContent=`${t.cred}: ${S.score}%, ${l}`;

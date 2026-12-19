@@ -555,7 +555,7 @@ function fresh(arr,key){
 function makeExcuse(sit){
   const D=X[S.lang];
   const s=sit.replace(/[.!?…\s]+$/,"");
-  const sl=s.charAt(0).toLowerCase()+s.slice(1);
+  const sl=/^I\b/.test(s)||/^[A-ZÀ-Ý]{2}/.test(s)?s:s.charAt(0).toLowerCase()+s.slice(1);
   let core;
   if(S.lvl==="high"){
     core=`${fresh(D.high.why,"hw")}. ${fresh(D.high.end,"he")}`;
@@ -563,7 +563,7 @@ function makeExcuse(sit){
     const P=S.lvl==="low"?D.low:D.mid,k=S.lvl;
     core=`${fresh(P.who,k+"w")} ${fresh(P.did,k+"d")}, ${fresh(P.end,k+"e")}`;
   }
-  let out=pick(D.open).replace("{s}",sl).replace("{c}",core);
+  let out=pick(S.lvl==="high"?[D.open[0],D.open[1],D.open[3]]:D.open).replace("{s}",sl).replace("{c}",core);
   out=out.replace(/((?<!\.)\.\s+)([a-záéíóúâêôãõàçñ])/g,(m,a,b)=>a+b.toUpperCase());
   if(S.lvl==="low"&&Math.random()<.3)out=pick(D.frame)+" "+out;
   return out;

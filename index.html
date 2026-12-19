@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-skin="fofo">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Botão da Desculpa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Leckerli+One&family=Inter:wght@400;600;800&family=Space+Grotesk:wght@400;500;600;700&family=Caveat+Brush&family=Patrick+Hand&family=Press+Start+2P&family=VT323&family=Chewy&family=Luckiest+Guy&family=Grandstander:wght@700;800&family=Sniglet:wght@400;800&family=Quicksand:wght@500;600;700&family=Baloo+2:wght@500;600;700;800&family=Fredoka:wght@500;600;700&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--onred:#fff;
+--bg:#fff6f9;--ink:#4a2f4f;--card:#fffafc;--red:#e8344a;--redd:#a81e33;--blue:#b8dcff;--blued:#8fb6e0;--lav:#d9c8ff;--lavh:#c9b3ff;--lavd:#b29ee6;--mint:#c6f0e0;--mintd:#8fcfb5;--pink:#ffc2da;--pinkd:#e79bbd;--soft:#fff0f6;
+--edge:#fff;--goedge:#fff;--s1:var(--pink);--s2:var(--lav);--s3:var(--blue);
+--ft:"Leckerli One",Pacifico,cursive;--ftw:400;--fts:clamp(38px,8vw,64px);--tsh:3px 3px 0 var(--pink);
+--fh:Pacifico,cursive;--fu:Fredoka,Nunito,sans-serif;--fuw:600;--us:16px;--fb:Nunito,system-ui,sans-serif;--fs:17px;
+--r:24px;--rp:999px;--bw:3px;
+--boxbg:linear-gradient(#ffd6e8,#f5b3d0);--boxr:50% 50% 32px 32px;--boxsh:0 12px 0 #e79bbd,0 14px 30px #d38fb060,inset 0 6px 0 #fff8;--gor:50%;
+--pat:radial-gradient(600px 420px at 8% 0%,#ffd6e6 0,#ffd6e600 70%),radial-gradient(520px 420px at 100% 18%,#e9e0ff 0,#e9e0ff00 70%),radial-gradient(640px 480px at 50% 100%,#ffe6d6 0,#ffe6d600 70%)}
+[data-skin=escuro]{color-scheme:dark;
+--bg:#0a0a0c;--ink:#f3f3f6;--card:#16161b;--red:#ffffff;--redd:#8e8e99;--onred:#0a0a0c;--blue:#26262e;--blued:#000;--lav:#26262e;--lavh:#34343e;--lavd:#000;--mint:#26262e;--mintd:#000;--pink:#26262e;--pinkd:#000;--soft:#1e1e25;
+--edge:#2c2c35;--goedge:#0a0a0c;--s1:transparent;--s2:transparent;--s3:transparent;
+--ft:"Space Grotesk",system-ui,sans-serif;--ftw:700;--fts:clamp(36px,7.4vw,60px);--tsh:none;
+--fh:"Space Grotesk",system-ui,sans-serif;--fu:"Space Grotesk",system-ui,sans-serif;--fuw:500;--us:16px;--fb:"Space Grotesk",system-ui,sans-serif;--fs:17px;
+--r:18px;--rp:12px;--bw:1px;
+--boxbg:linear-gradient(#24242b,#121216);--boxr:28px;--boxsh:0 20px 40px #000,inset 0 1px 0 #ffffff14;--gor:50%;
+--pat:none}
+[data-skin=jardim]{color-scheme:light;
+--bg:#edf5d8;--ink:#3b2f22;--card:#fffdf4;--red:#e23b3b;--redd:#9e2121;--blue:#d4ecf7;--blued:#3b2f22;--lav:#f9d5e0;--lavh:#f5bfd0;--lavd:#3b2f22;--mint:#d9efc2;--mintd:#3b2f22;--pink:#ffe3a3;--pinkd:#3b2f22;--soft:#fbf7e6;
+--edge:#3b2f22;--goedge:#3b2f22;--s1:#b5d89a;--s2:#f5bfd0;--s3:#ffd27a;
+--ft:"Caveat Brush",cursive;--ftw:400;--fts:clamp(44px,9vw,72px);--tsh:3px 3px 0 #b5d89a;
+--fh:"Caveat Brush",cursive;--fu:"Patrick Hand",cursive;--fuw:400;--us:19px;--fb:"Patrick Hand",cursive;--fs:20px;
+--r:255px 18px 225px 18px/18px 225px 18px 255px;--rp:255px 15px 225px 15px/15px 225px 15px 255px;--bw:2.5px;
+--boxbg:linear-gradient(#86a865,#6a8a4b);--boxr:14px 14px 48px 48px;--boxsh:4px 6px 0 #3b2f22;--gor:50%;
+--pat:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' fill='none' stroke='%237a9a5a' stroke-width='2' stroke-linecap='round'%3E%3Cg transform='translate(30 34)'%3E%3Ccircle r='4' fill='%23ffd27a' stroke='%23c98f2a'/%3E%3Cpath d='M0-5c-4-9 4-9 0 0M5 0c9-4 9 4 0 0M0 5c4 9-4 9 0 0M-5 0c-9 4-9-4 0 0' stroke='%23e58aa7'/%3E%3Cpath d='M0 9v18M0 20c5-2 8-6 8-10'/%3E%3C/g%3E%3Cpath d='M110 120c4-14 14-16 20-12-4 10-12 14-20 12zM110 120l14-10'/%3E%3Cpath d='M96 40l2 4 4 1-4 1-2 4-2-4-4-1 4-1z' stroke='%23e58aa7'/%3E%3Cpath d='M20 140c3-8 3-8 6 0M28 140c2-6 4-6 5 0'/%3E%3C/svg%3E")}
+[data-skin=doces]{color-scheme:light;
+--bg:#fff4cc;--ink:#7a4a32;--card:#fffdf7;--red:#e8344a;--redd:#a81e33;--blue:#bfe6ff;--blued:#8fc3e6;--lav:#ffd1e6;--lavh:#ffb8d8;--lavd:#f29bc2;--mint:#c4f2e2;--mintd:#86d3b8;--pink:#ffd84a;--pinkd:#e0b52a;--soft:#fff8e6;
+--edge:#fff;--goedge:#fff;--s1:#ffb3cf;--s2:#b9f0de;--s3:#ffd84a;
+--ft:Chewy,cursive;--ftw:400;--fts:clamp(42px,8.6vw,70px);--tsh:3px 3px 0 #ffb3cf,6px 6px 0 #ffd84a;
+--fh:Chewy,cursive;--fu:'Baloo 2',sans-serif;--fuw:600;--us:17px;--fb:'Baloo 2',sans-serif;--fs:18px;
+--r:30px;--rp:999px;--bw:4px;
+--boxbg:repeating-linear-gradient(90deg,#ffb3cf 0 22px,#ffd1e6 22px 44px);--boxr:50% 50% 40px 40px / 40% 40% 40px 40px;--boxsh:0 12px 0 #f29bc2,inset 0 10px 0 #fff;--gor:50%;
+--pat:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E %3Cg transform='translate%288 6%29'%3E%3Cpath d='M16 50h28l-4 22H20z' fill='%23ffb3cf'/%3E%3Cpath d='M22 50l2 22M30 50v22M38 50l-2 22' stroke='%23fff' stroke-width='2'/%3E%3Ccircle cx='21' cy='46' r='8' fill='%23fff'/%3E%3Ccircle cx='39' cy='46' r='8' fill='%23fff'/%3E%3Ccircle cx='30' cy='38' r='10' fill='%23fff'/%3E%3Crect x='24' y='40' width='5' height='2' rx='1' fill='%238fd3ff' transform='rotate%28-30 26 41%29'/%3E%3Crect x='33' y='44' width='5' height='2' rx='1' fill='%23ffd84a' transform='rotate%2825 35 45%29'/%3E%3Cpath d='M30 28q2-6 6-7' stroke='%237a9a5a' stroke-width='2' fill='none'/%3E%3Ccircle cx='30' cy='29' r='5' fill='%23e8344a'/%3E%3Ccircle cx='28.5' cy='27.5' r='1.4' fill='%23fff'/%3E%3C/g%3E %3Cg transform='translate%28118 18%29'%3E%3Cpath d='M14 26v34' stroke='%23fff' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='14' cy='14' r='14' fill='%23ffd1e6'/%3E%3Cpath d='M14 14m-3 0a3 3 0 1 1 6 0a6 6 0 1 1-12 0a9 9 0 1 1 18 0a12 12 0 0 1-12 12' stroke='%23ff7fb5' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/g%3E %3Cg transform='translate%2852 128%29'%3E%3Cpath d='M8 14L-6 4v20z' fill='%237fdcc0'/%3E%3Cpath d='M44 14l14-10v20z' fill='%237fdcc0'/%3E%3Crect x='6' y='4' width='40' height='20' rx='10' fill='%23b9f0de'/%3E%3Cpath d='M16 4l-4 20M26 4l-4 20M36 4l-4 20' stroke='%23fff' stroke-width='3'/%3E%3C/g%3E %3Cg transform='translate%28130 120%29'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23f2c48d'/%3E%3Ccircle cx='16' cy='16' r='13' fill='%23ffa8c8'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23fff4cc'/%3E%3Crect x='6' y='9' width='5' height='2' rx='1' fill='%23fff' transform='rotate%28-40 8 10%29'/%3E%3Crect x='21' y='22' width='5' height='2' rx='1' fill='%238fd3ff' transform='rotate%2830 23 23%29'/%3E%3Crect x='22' y='7' width='5' height='2' rx='1' fill='%23ffd84a'/%3E%3C/g%3E %3Crect x='92' y='86' width='6' height='2.5' rx='1.2' fill='%23ff9ec7' transform='rotate%2835 95 87%29'/%3E%3Crect x='20' y='104' width='6' height='2.5' rx='1.2' fill='%238fd3ff' transform='rotate%28-20 23 105%29'/%3E%3Crect x='160' y='86' width='6' height='2.5' rx='1.2' fill='%23c9b3ff' transform='rotate%2860 163 87%29'/%3E%3Ccircle cx='104' cy='162' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E")}
+[data-skin=ceu]{color-scheme:light;--onred:#5a3d00;
+--bg:#cfeaff;--ink:#3c4a7a;--card:#ffffff;--red:#ffc93c;--redd:#e39a12;--blue:#d9ecff;--blued:#9cc9ff;--lav:#e7e0ff;--lavh:#d6cbff;--lavd:#b9aef0;--mint:#d6f7e2;--mintd:#9be3b5;--pink:#ffe0e8;--pinkd:#ffb3c7;--soft:#f3f9ff;
+--edge:#fff;--goedge:#fff;--s1:#9cc9ff;--s2:#ffd6a5;--s3:#c6f2d4;
+--ft:Sniglet,sans-serif;--ftw:800;--fts:clamp(40px,8.4vw,68px);--tsh:0 4px 0 #9cc9ff;
+--fh:Sniglet,sans-serif;--fu:Quicksand,sans-serif;--fuw:700;--us:16px;--fb:Quicksand,sans-serif;--fs:17px;
+--r:36px;--rp:999px;--bw:4px;
+--boxbg:linear-gradient(#aee0ff,#7fc0ff);--boxr:40px;--boxsh:0 10px 0 #6aa6e8,0 18px 30px #6fa8e040;--gor:50%;
+--pat:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E %3Cg transform='translate%2814 20%29'%3E%3Cellipse cx='34' cy='30' rx='30' ry='16' fill='%23fff'/%3E%3Ccircle cx='22' cy='20' r='12' fill='%23fff'/%3E%3Ccircle cx='42' cy='16' r='15' fill='%23fff'/%3E%3Ccircle cx='26' cy='30' r='2.2' fill='%233c4a7a'/%3E%3Ccircle cx='42' cy='30' r='2.2' fill='%233c4a7a'/%3E%3Cpath d='M30 35q4 3 8 0' stroke='%233c4a7a' stroke-width='1.8' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='20' cy='35' r='3' fill='%23ffb3c7'/%3E%3Ccircle cx='48' cy='35' r='3' fill='%23ffb3c7'/%3E%3C/g%3E %3Cg transform='translate%28118 112%29' fill='none' stroke-width='5' stroke-linecap='round'%3E%3Cpath d='M4 40a30 30 0 0 1 60 0' stroke='%23ff9aa8'/%3E%3Cpath d='M11 40a23 23 0 0 1 46 0' stroke='%23ffd27a'/%3E%3Cpath d='M18 40a16 16 0 0 1 32 0' stroke='%239be3b5'/%3E%3Cpath d='M25 40a9 9 0 0 1 18 0' stroke='%239cc9ff'/%3E%3C/g%3E %3Cpath d='M150 30l3 7 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z' fill='%23ffe066'/%3E %3Cpath d='M40 150l2 4 4 1-3 3 1 4-4-2-4 2 1-4-3-3 4-1z' fill='%23ffe066'/%3E %3Ccircle cx='100' cy='80' r='3' fill='%23fff'/%3E%3Ccircle cx='184' cy='90' r='2' fill='%23fff'/%3E%3Ccircle cx='80' cy='186' r='2.5' fill='%23fff'/%3E%3C/svg%3E")}
+[data-skin=ceu] #go{background:radial-gradient(circle at 35% 30%,#fffbd1 0 14%,#ffd84a 42%,#f5a623 100%);color:#6b4500;text-shadow:0 1px 0 #fff6;box-shadow:0 0 0 10px #ffe9883d,0 12px 0 #d98a0f}
+[data-skin=ceu] #go:active,[data-skin=ceu] #go.down{box-shadow:0 0 0 10px #ffe9883d,0 2px 0 #d98a0f}
+[data-skin=ceu] .lvlb button[aria-pressed=true]{background:linear-gradient(90deg,#ff9aa8,#ffd27a,#9be3b5,#9cc9ff);color:#3c4a7a}
+[data-skin=ceu] .bar i{background:linear-gradient(90deg,#ff9aa8,#ffd27a,#9be3b5,#9cc9ff)}
+[data-skin=ceu] #txt{font-weight:700}
+[data-skin=urso]{color-scheme:light;--onred:#fff;
+--bg:#f2e2cc;--ink:#5b3a24;--card:#fffaf2;--red:#a0623a;--redd:#6f3f21;--blue:#f6e3c8;--blued:#d9b88f;--lav:#efd9bd;--lavh:#e6caa6;--lavd:#cfa97c;--mint:#f9e6bd;--mintd:#e0bd73;--pink:#f8d9d2;--pinkd:#e0aea3;--soft:#fbf1e3;
+--edge:#fff;--goedge:#fff;--s1:#e3c39d;--s2:#e9b9a8;--s3:#f2cf87;
+--ft:Grandstander,sans-serif;--ftw:800;--fts:clamp(40px,8.2vw,66px);--tsh:0 4px 0 #e3c39d;
+--fh:Grandstander,sans-serif;--fu:Nunito,sans-serif;--fuw:800;--us:16px;--fb:Nunito,sans-serif;--fs:17px;
+--r:30px;--rp:999px;--bw:3px;
+--boxbg:linear-gradient(#f8e5c9,#ecd0a8);--boxr:44px;--boxsh:0 12px 0 #d6b083,0 20px 30px #8a5a3333;--gor:50%;
+--pat:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E %3Cg transform='translate%2826 22%29'%3E%3Ccircle cx='6' cy='6' r='7' fill='%23b98257'/%3E%3Ccircle cx='38' cy='6' r='7' fill='%23b98257'/%3E%3Ccircle cx='6' cy='6' r='3.5' fill='%23e8c49c'/%3E%3Ccircle cx='38' cy='6' r='3.5' fill='%23e8c49c'/%3E%3Ccircle cx='22' cy='22' r='17' fill='%23c48c5e'/%3E%3Cellipse cx='22' cy='28' rx='8' ry='6' fill='%23f0d6b4'/%3E%3Ccircle cx='15' cy='19' r='2' fill='%234a2e1c'/%3E%3Ccircle cx='29' cy='19' r='2' fill='%234a2e1c'/%3E%3Cellipse cx='22' cy='25.5' rx='3' ry='2.2' fill='%234a2e1c'/%3E%3Cpath d='M19 30q3 2.5 6 0' stroke='%234a2e1c' stroke-width='1.4' fill='none' stroke-linecap='round'/%3E%3C/g%3E %3Cg transform='translate%28128 120%29' fill='%23dcb68e'%3E%3Cellipse cx='16' cy='22' rx='11' ry='9'/%3E%3Ccircle cx='4' cy='10' r='4.5'/%3E%3Ccircle cx='13' cy='4' r='4.5'/%3E%3Ccircle cx='23' cy='4' r='4.5'/%3E%3Ccircle cx='31' cy='11' r='4.5'/%3E%3C/g%3E %3Cg transform='translate%28130 30%29'%3E%3Cpath d='M6 8h22v4c0 12-4 18-11 18S6 24 6 12z' fill='%23f2b84b'/%3E%3Crect x='4' y='4' width='26' height='6' rx='3' fill='%23c98b55'/%3E%3Cpath d='M12 12c0 5 3 5 3 9' stroke='%23fff' stroke-width='2' fill='none' stroke-linecap='round' opacity='.7'/%3E%3C/g%3E %3Cpath d='M60 150c-3-4.5-10-1.4-7 4.5l7 5.7 7-5.7c3-5.9-4-9-7-4.5z' fill='%23e9a6a0'/%3E %3Ccircle cx='100' cy='96' r='2.5' fill='%23fff'/%3E%3Ccircle cx='186' cy='190' r='2' fill='%23fff'/%3E%3C/svg%3E")}
+[data-skin=urso] .box{border-color:#fff}
+[data-skin=urso] .box::before{content:'';position:absolute;left:13%;right:13%;top:9%;height:68px;background:radial-gradient(circle 34px at 34px 34px,#e8c49c 0 15px,#9a6038 16px 32px,transparent 33px),radial-gradient(circle 34px at calc(100% - 34px) 34px,#e8c49c 0 15px,#9a6038 16px 32px,transparent 33px);pointer-events:none}
+[data-skin=urso] #go{position:relative;background:radial-gradient(circle at 35% 30%,#d9a06e 0 12%,#a86b40 45%,#7d4a28 100%);border:5px solid #fff;box-shadow:0 12px 0 #5e3519,0 20px 26px #5e351955;color:#fff3e0;text-shadow:0 2px 0 #5e3519}
+[data-skin=urso] #go:active,[data-skin=urso] #go.down{box-shadow:0 2px 0 #5e3519}
+[data-skin=urso] .lvlb button[aria-pressed=true]{background:#a0623a;color:#fff}
+[data-skin=urso] .bar i{background:linear-gradient(90deg,#f2b84b,#a0623a)}
+[data-skin=urso] #txt{font-weight:800}
+[data-skin=coco]{color-scheme:light;--onred:#fff;
+--bg:#fbf0d4;--ink:#5a3417;--card:#fffaf0;--red:#8a5226;--redd:#5c3212;--blue:#e9f6ff;--blued:#b7d6ea;--lav:#f0dcc4;--lavh:#e6c9a6;--lavd:#c9a27a;--mint:#e4f4cf;--mintd:#a8cf7a;--pink:#fff;--pinkd:#e2d6c4;--soft:#fdf5e4;
+--edge:#fff;--goedge:#fff;--s1:#d9b48a;--s2:#b8dc8a;--s3:#e8c58f;
+--ft:'Luckiest Guy',cursive;--ftw:400;--fts:clamp(38px,8vw,64px);--tsh:3px 4px 0 #b8dc8a;
+--fh:'Luckiest Guy',cursive;--fu:Nunito,sans-serif;--fuw:800;--us:16px;--fb:Nunito,sans-serif;--fs:17px;
+--r:30px;--rp:999px;--bw:3px;
+--boxbg:radial-gradient(ellipse 72% 58% at 50% 56%,#bfe6ff 0 58%,#e9f6ff 59% 64%,#ffffff 65%);--boxr:50% 50% 42% 42% / 46% 46% 54% 54%;--boxsh:0 12px 0 #d3d9e0,0 20px 30px #5a341722;--gor:50%;
+--pat:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E %3Cg transform='translate%2820 24%29'%3E%3Cellipse cx='26' cy='44' rx='26' ry='10' fill='%239a6232'/%3E%3Cellipse cx='26' cy='32' rx='20' ry='9' fill='%23a86b3c'/%3E%3Cellipse cx='26' cy='21' rx='13' ry='8' fill='%23b77845'/%3E%3Cpath d='M26 13c-2-5 2-9 6-10-1 4 1 7-6 10z' fill='%23b77845'/%3E%3Ccircle cx='19' cy='31' r='4' fill='%23fff'/%3E%3Ccircle cx='33' cy='31' r='4' fill='%23fff'/%3E%3Ccircle cx='20' cy='32' r='2' fill='%233a2210'/%3E%3Ccircle cx='34' cy='32' r='2' fill='%233a2210'/%3E%3Cpath d='M20 40q6 5 12 0' stroke='%233a2210' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='14' cy='38' r='2.5' fill='%23f2a0a0' opacity='.8'/%3E%3Ccircle cx='38' cy='38' r='2.5' fill='%23f2a0a0' opacity='.8'/%3E%3C/g%3E %3Cg transform='translate%28130 110%29'%3E%3Crect x='0' y='6' width='34' height='30' rx='4' fill='%23fff'/%3E%3Cellipse cx='34' cy='21' rx='8' ry='15' fill='%23f3f3f3'/%3E%3Cellipse cx='34' cy='21' rx='3' ry='6' fill='%23d8d8d8'/%3E%3Cpath d='M0 36h18v14H0z' fill='%23fff'/%3E%3Cpath d='M6 42h6' stroke='%23e8e8e8' stroke-width='2'/%3E%3C/g%3E %3Cg fill='none' stroke='%239ccc5a' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='M140 28c-4 4 4 8 0 12s4 8 0 12'/%3E%3Cpath d='M152 22c-4 4 4 8 0 12s4 8 0 12'/%3E%3Cpath d='M40 140c-4 4 4 8 0 12s4 8 0 12'/%3E%3C/g%3E %3Ccircle cx='96' cy='96' r='2.5' fill='%23fff'/%3E%3Ccircle cx='186' cy='186' r='2' fill='%23fff'/%3E%3Cpath d='M90 180l2 5 5 2-5 2-2 5-2-5-5-2 5-2z' fill='%23ffd84a'/%3E%3C/svg%3E")}
+[data-skin=coco] h1{letter-spacing:.02em;padding-top:6px}
+[data-skin=coco] h2{letter-spacing:.02em}
+[data-skin=coco] .box{border-color:#fff}
+[data-skin=coco] .box::before{content:'';position:absolute;top:-46px;left:50%;width:120px;height:50px;transform:translateX(-50%);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='50' fill='none' stroke='%238cc04a' stroke-width='4' stroke-linecap='round'%3E%3Cpath d='M30 46c-7-6 7-12 0-19s7-13 0-20'/%3E%3Cpath d='M60 46c-7-6 7-12 0-19s7-13 0-20'/%3E%3Cpath d='M90 46c-7-6 7-12 0-19s7-13 0-20'/%3E%3C/svg%3E") no-repeat center/contain;pointer-events:none}
+[data-skin=coco] #go{background:radial-gradient(circle at 35% 28%,#d39a64 0 12%,#a86b3c 42%,#7a4520 100%);border:5px solid #fff;box-shadow:0 12px 0 #4e2a10,0 20px 26px #4e2a1055;color:#fff6e6;text-shadow:0 2px 0 #4e2a10;font-family:'Luckiest Guy',cursive;font-weight:400;letter-spacing:.03em}
+[data-skin=coco] #go:active,[data-skin=coco] #go.down{box-shadow:0 2px 0 #4e2a10}
+[data-skin=coco] .lvlb button[aria-pressed=true]{background:#8a5226;color:#fff}
+[data-skin=coco] .bar i{background:linear-gradient(90deg,#9ccc5a,#8a5226)}
+[data-skin=coco] #txt{font-weight:800}
+[data-skin=coco] .credit{letter-spacing:.03em}
+[data-skin=pixel]{color-scheme:dark;
+--bg:#1d1640;--ink:#fff;--card:#2f2566;--red:#ff3355;--redd:#9c0f2a;--blue:#3a8ee6;--blued:#000;--lav:#5a4bc4;--lavh:#7060e0;--lavd:#000;--mint:#2fbf71;--mintd:#000;--pink:#ff77a8;--pinkd:#000;--soft:#251d52;
+--edge:#000;--goedge:#000;--s1:#000;--s2:#000;--s3:#000;
+--ft:"Press Start 2P",monospace;--ftw:400;--fts:clamp(22px,4.6vw,40px);--tsh:4px 4px 0 #ff3355;
+--fh:"Press Start 2P",monospace;--fu:VT323,monospace;--fuw:400;--us:24px;--fb:VT323,monospace;--fs:24px;
+--r:0;--rp:0;--bw:4px;
+--boxbg:#55556e;--boxr:0;--boxsh:8px 8px 0 #000,inset -8px -8px 0 #3a3a4e,inset 8px 8px 0 #7a7a96;--gor:0;
+--pat:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' shape-rendering='crispEdges'%3E%3Cg fill='%23ffe066'%3E%3Crect x='20' y='14' width='4' height='12'/%3E%3Crect x='16' y='18' width='12' height='4'/%3E%3C/g%3E%3Crect x='70' y='60' width='4' height='4' fill='%23fff'/%3E%3Crect x='44' y='80' width='4' height='4' fill='%23ff77a8'/%3E%3Crect x='80' y='22' width='4' height='4' fill='%233a8ee6'/%3E%3C/svg%3E")}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--pat),var(--bg);background-attachment:fixed;color:var(--ink);font:var(--fs)/1.5 var(--fb);overflow-x:clip;min-height:100vh}
+main{max-width:980px;margin:0 auto;padding:24px max(16px,4vw) 48px;position:relative}
+h1{font:var(--ftw) var(--fts)/1.15 var(--ft);margin:8px 0 4px;text-align:center;color:var(--ink);text-shadow:var(--tsh)}
+[data-skin=pixel] h1{line-height:1.4;margin-top:20px}
+.sub{text-align:center;margin:10px 0 20px;font-weight:700}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:28px;align-items:center}
+@media(max-width:700px){.stage{grid-template-columns:minmax(0,1fr)}}
+.machine{display:flex;flex-direction:column;align-items:center}
+.box{width:min(280px,80vw);aspect-ratio:1;background:var(--boxbg);border:4px solid var(--edge);border-radius:var(--boxr);display:grid;place-items:center;box-shadow:var(--boxsh);position:relative}
+[data-skin=fofo] .box,[data-skin=doces] .box,[data-skin=ceu] .box{border-color:#fff}
+[data-skin=doces] #txt{font-weight:800}
+.box::after{content:"";position:absolute;bottom:-36px;left:15%;right:15%;height:16px;border-radius:50%;background:#0000001a}
+[data-skin=pixel] .box::after{border-radius:0;height:8px;bottom:-28px}
+#go{width:66%;aspect-ratio:1;border-radius:var(--gor);border:5px solid var(--goedge);cursor:pointer;background:radial-gradient(circle at 35% 30%,#ff8a93 0 12%,var(--red) 38%,#c22a36 100%);box-shadow:0 14px 0 var(--redd);transform:translateY(-8px);transition:transform .08s,box-shadow .08s;font:700 clamp(19px,3.4vw,24px)/1.1 var(--fu);color:#fff;padding:0 14px;text-shadow:0 2px 0 #7a1520}
+[data-skin=escuro] #go{background:radial-gradient(circle at 35% 30%,#fff 0 22%,#ececf0 50%,#c4c4cc 100%);color:#0a0a0c;text-shadow:none}
+[data-skin=doces] #go{background:radial-gradient(circle at 35% 30%,#d4ffe0 0 12%,#4fd88a 40%,#25a85f 100%);box-shadow:0 14px 0 #1b7f47;text-shadow:0 2px 0 #13633a}
+[data-skin=doces] #go:active,[data-skin=doces] #go.down{box-shadow:0 2px 0 #1b7f47}
+[data-skin=doces] .lvlb button[aria-pressed=true]{background:#3cc77a;color:#fff;box-shadow:0 3px 0 #1b7f47}
+[data-skin=jardim] .lvlb button[aria-pressed=true]{background:#d94f86;color:#fff}
+[data-skin=jardim] #go{background:radial-gradient(circle at 35% 30%,#ffc2d9 0 12%,#e2669a 40%,#b83a70 100%);box-shadow:0 14px 0 #8a2752;text-shadow:0 2px 0 #6e1d41}
+[data-skin=jardim] #go:active,[data-skin=jardim] #go.down{box-shadow:0 2px 0 #8a2752}
+[data-skin=fofo] h1{font:700 clamp(40px,8vw,66px)/1.1 Fredoka,sans-serif;color:#ff4f8b;text-shadow:none;letter-spacing:-.01em}
+[data-skin=fofo] .sub{color:#9a6a8c;font-weight:600}
+[data-skin=fofo] h2,[data-skin=fofo] .credit{font-family:Fredoka,sans-serif;font-weight:600}
+[data-skin=fofo] .credit{color:#d0457e}
+[data-skin=fofo] .own,[data-skin=fofo] .bubble,[data-skin=fofo] .panel{border:1px solid #ffe1ec;border-radius:28px;background:#fff;box-shadow:0 24px 50px -24px #ff6f9f59}
+[data-skin=fofo] .bubble::before{border-right-color:#fff;filter:drop-shadow(-1px 0 0 #ffe1ec)}
+@media(max-width:700px){[data-skin=fofo] .bubble::before{border-bottom-color:#fff;border-right-color:transparent}}
+[data-skin=fofo] .own input{border-radius:18px;background:#fff7fa;border:1.5px solid #ffd6e5}
+[data-skin=fofo] #mic{border-radius:14px;background:#ffe4ee;color:#d63b74}
+[data-skin=fofo] .box{background:radial-gradient(circle at 50% 45%,#fff 0 40%,#ffe9f1 75%);border:1px solid #ffe1ec;border-radius:50%;box-shadow:0 30px 60px -30px #ff6f9f80,inset 0 -8px 20px #ffd3e2}
+[data-skin=fofo] .box::after{display:none}
+[data-skin=fofo] #go{width:62%;background:linear-gradient(160deg,#ff8db0,#ff3d74);border:0;box-shadow:0 10px 0 #d92a5c,0 26px 34px -10px #ff3d7499;text-shadow:none;font-family:Fredoka,sans-serif;font-weight:600}
+[data-skin=fofo] #go:active,[data-skin=fofo] #go.down{box-shadow:0 2px 0 #d92a5c,0 10px 20px -8px #ff3d7499}
+[data-skin=fofo] .btn,[data-skin=fofo] #say,[data-skin=fofo] #again{border:0;border-radius:14px;box-shadow:none;font-weight:600}
+[data-skin=fofo] #say{background:#ffe4ee;color:#d63b74}
+[data-skin=fofo] #copy{background:#e8f0ff;color:#3d6fd1}
+[data-skin=fofo] #again{background:#e2f7ee;color:#25895c}
+[data-skin=fofo] .btn:hover{filter:brightness(.97)}
+[data-skin=fofo] #say.on{background:#ff3d74;color:#fff}
+[data-skin=fofo] .lvlb button{background:#f1ebff;color:#7457c9;border:0;border-radius:14px;box-shadow:none}
+[data-skin=fofo] .lvlb button:hover{background:#e7deff}
+[data-skin=fofo] .lvlb button[aria-pressed=true]{background:#ff3d6e;color:#fff;box-shadow:0 8px 16px -6px #ff3d6e99}
+[data-skin=fofo] .bar{border:0;background:#ffeaf1;height:8px}
+[data-skin=fofo] .bar i{background:linear-gradient(90deg,#ffa3c1,#ff3d74);border-radius:8px}
+[data-skin=fofo] #menu,[data-skin=fofo] .prefs{border:1px solid #ffe1ec;box-shadow:0 12px 28px -12px #ff6f9f66}
+[data-skin=fofo] .prefs select{border:1.5px solid #ffd6e5;border-radius:12px;box-shadow:none;background-color:#fff7fa}
+[data-skin=fofo] ol li::marker{color:#ff4f8b}
+[data-skin=pixel] #go{background:var(--red);box-shadow:0 12px 0 var(--redd),inset -8px -8px 0 #c41d40,inset 8px 8px 0 #ff8099;font-size:30px;text-shadow:3px 3px 0 #000}
+#go:disabled{cursor:wait;filter:saturate(.7)}
+#go:active,#go.down{transform:translateY(6px);box-shadow:0 2px 0 var(--redd)}
+#go:focus-visible,button:focus-visible{outline:4px solid var(--red);outline-offset:3px}
+.bubble{background:var(--card);border:var(--bw) solid var(--edge);border-radius:var(--r);padding:24px 26px;position:relative;box-shadow:10px 10px 0 var(--s2);min-height:220px;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+[data-skin=fofo] .bubble{border-width:4px}
+.bubble::before{content:"";position:absolute;left:-26px;top:50%;border:14px solid transparent;border-right:22px solid var(--edge);transform:translateY(-50%)}
+@media(max-width:700px){.bubble::before{left:50%;top:-34px;border:14px solid transparent;border-bottom:22px solid var(--edge);transform:translateX(-50%)}}
+#txt{font-size:clamp(20px,3.2vw,26px);font-weight:900;line-height:1.3;margin:0}
+[data-skin=jardim] #txt,[data-skin=pixel] #txt{font-weight:400;font-size:clamp(24px,3.6vw,30px)}
+#txt.wait{font-weight:700;font-size:clamp(18px,2.6vw,22px);opacity:.7;font-style:italic}
+[data-skin=jardim] #txt.wait,[data-skin=pixel] #txt.wait{font-weight:400;font-size:clamp(21px,3vw,26px)}
+#txt.pop{animation:pop .35s ease-out}
+@keyframes pop{0%{transform:scale(.85);opacity:0}100%{transform:none;opacity:1}}
+.meter{font-weight:700}
+.meter[hidden],.row[hidden]{display:none}
+.bar{height:16px;border-radius:var(--rp);border:2px solid var(--edge);background:var(--soft);overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--pink),var(--red));width:0;transition:width .6s}
+[data-skin=escuro] .bar i,[data-skin=pixel] .bar i{background:var(--red)}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+.btn{font:var(--fuw) var(--us) var(--fu);min-height:44px;padding:8px 20px;border-radius:var(--rp);border:2px solid var(--edge);background:var(--blue);color:var(--ink);cursor:pointer;box-shadow:0 4px 0 var(--blued)}
+#again{background:var(--mint);box-shadow:0 4px 0 var(--mintd)}
+#say{display:inline-flex;align-items:center;gap:6px;background:var(--pink);box-shadow:0 4px 0 var(--pinkd)}
+#say[hidden]{display:none}
+#say.on{background:var(--red);color:var(--onred);box-shadow:0 4px 0 var(--redd)}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 #0002}
+section{margin-top:48px}
+h2{font:400 clamp(26px,4vw,34px)/1.3 var(--fh);margin:0 0 12px}
+[data-skin=escuro] h2{font-weight:700}
+[data-skin=escuro] h1{letter-spacing:-.03em}
+[data-skin=escuro] #txt{font-weight:600}
+[data-skin=escuro] #txt.wait,[data-skin=escuro] #txt.pop{font-style:normal}
+[data-skin=escuro] #txt.wait{font-weight:400}
+[data-skin=pixel] h2{font-size:clamp(16px,3vw,22px);line-height:1.5}
+.panel{background:var(--card);border:var(--bw) solid var(--edge);box-shadow:8px 8px 0 var(--s3);border-radius:var(--r);padding:18px 20px}
+ol{margin:0;padding-left:22px}
+ol li{margin-bottom:8px}ol li::marker{color:var(--red);font-weight:900}
+label{font-weight:700;display:block;margin-bottom:4px}
+.empty{opacity:.75}
+#msg{min-height:1.5em;font-weight:700;margin:0}
+.own{margin:0 0 34px;background:var(--card);border:var(--bw) solid var(--edge);border-radius:var(--r);padding:16px 20px;box-shadow:8px 8px 0 var(--s1)}
+.own label{font-weight:700;display:block;margin-bottom:8px}
+.ownrow{display:flex;flex-wrap:wrap;gap:10px}
+.field{position:relative;flex:1 1 260px}
+.own input{width:100%;margin:0;display:block;font:var(--us) var(--fb);min-height:52px;padding:10px 60px 10px 18px;border-radius:var(--rp);border:2px solid var(--lav);background:var(--soft);color:var(--ink)}
+[data-skin=jardim] .own input,[data-skin=pixel] .own input{border-color:var(--edge)}
+.own input::placeholder{color:var(--ink);opacity:.55}
+.own input:focus-visible{outline:4px solid var(--red);outline-offset:2px}
+#mic{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:var(--gor);border:0;padding:0;display:grid;place-items:center;background:var(--lav);color:var(--ink);cursor:pointer}
+#mic:hover{background:var(--lavh)}
+#mic[hidden]{display:none}
+#mic.on{background:var(--red);color:var(--onred);animation:pulse 1s infinite alternate}
+@keyframes pulse{to{box-shadow:0 0 0 8px #e8344a33}}
+.lvl{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:14px;font-weight:700}
+.lvlb{display:flex;flex-wrap:wrap;gap:8px}
+.lvlb button{font:var(--fuw) var(--us) var(--fu);min-height:44px;padding:6px 18px;border-radius:var(--rp);border:2px solid var(--edge);color:var(--ink);cursor:pointer;box-shadow:0 3px 0 #0001;background:var(--lav)}
+.lvlb button:hover{background:var(--lavh)}
+.lvlb button[aria-pressed=true]{background:var(--red);color:var(--onred)}
+.credit{text-align:center;margin:44px 0 0;font:var(--ftw) clamp(20px,3vw,24px)/1.3 var(--ft);color:var(--ink)}
+[data-skin=pixel] .credit{font-size:clamp(11px,2vw,14px);line-height:2}
+.credit svg{vertical-align:-1px;margin-left:4px}
+#aimsg{margin:8px 0 0;min-height:1.4em;font-weight:700;font-size:15px}
+[data-skin=jardim] #aimsg,[data-skin=pixel] #aimsg{font-weight:400;font-size:20px}
+#menu{position:absolute;top:16px;right:max(16px,4vw);width:48px;height:48px;border-radius:var(--gor);border:2px solid var(--edge);background:var(--card);box-shadow:0 3px 0 var(--s1);cursor:pointer;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;padding:0;z-index:5}
+#menu i{display:block;width:20px;height:3px;border-radius:2px;background:var(--ink);transition:transform .2s,opacity .2s}
+#menu[aria-expanded=true]{background:var(--red)}
+#menu[aria-expanded=true] i{background:var(--onred)}
+#menu[aria-expanded=true] i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+#menu[aria-expanded=true] i:nth-child(2){opacity:0}
+#menu[aria-expanded=true] i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.prefs{position:absolute;top:74px;right:max(16px,4vw);z-index:5;background:var(--card);border:var(--bw) solid var(--edge);border-radius:20px;box-shadow:6px 6px 0 var(--s2);padding:14px 16px;display:grid;gap:12px;width:min(260px,calc(100vw - 32px))}
+[data-skin=pixel] .prefs,[data-skin=escuro] .prefs{border-radius:var(--r)}
+.prefs[hidden]{display:none}
+.prefs label{display:grid;gap:4px;margin:0;font:var(--fuw) 15px var(--fu)}
+[data-skin=jardim] .prefs label,[data-skin=pixel] .prefs label{font-size:20px}
+.prefs select{width:100%;margin:0;min-height:44px;padding:6px 36px 6px 14px;border-radius:var(--rp);border:2px solid var(--edge);background:var(--soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23e8344a' stroke-width='2' fill='none'/%3E%3C/svg%3E") no-repeat right 14px center;appearance:none;font:var(--fuw) var(--us) var(--fu);color:var(--ink);box-shadow:0 3px 0 var(--s1);cursor:pointer}
+.prefs select:focus-visible{outline:4px solid var(--red);outline-offset:2px}
+@media(max-width:600px){h1{padding:0 52px}}
+@media(prefers-reduced-motion:reduce){#txt.pop,#mic.on{animation:none}.bar i,#go,#menu i{transition:none}}
+#deco{position:absolute;inset:0;pointer-events:none;z-index:3;display:none}
+[data-skin=fofo] #deco{display:block}
+#deco span{position:absolute;display:block;animation:floaty var(--t) ease-in-out var(--d) infinite alternate}
+#deco span.tw svg{animation:twinkle var(--t2) ease-in-out var(--d) infinite}
+#deco svg{display:block;width:100%;height:100%}
+@keyframes floaty{from{transform:translateY(0) rotate(-6deg)}to{transform:translateY(-18px) rotate(6deg)}}
+@keyframes twinkle{0%,100%{transform:scale(.6);opacity:.35}50%{transform:scale(1.1);opacity:1}}
+.bit{position:fixed;z-index:20;width:22px;height:22px;margin:-11px 0 0 -11px;pointer-events:none;animation:burst .9s cubic-bezier(.2,.7,.3,1) forwards}
+.bit svg{display:block;width:100%;height:100%}
+@keyframes burst{0%{transform:translate(0,0) scale(.3) rotate(0);opacity:1}70%{opacity:1}100%{transform:translate(var(--dx),var(--dy)) scale(1) rotate(var(--r));opacity:0}}
+@media(prefers-reduced-motion:reduce){#deco span,#deco span.tw svg{animation:none}.bit{display:none}}
+</style>
+</head>
+<body>
+<main>
+<div id="deco" aria-hidden="true"></div>
+<h1 id="t-title">Botão da Desculpa</h1>
+<p class="sub" id="t-sub">Escreva ou fale o problema, aperte o botão, salve sua pele.</p>
+
+<button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="prefs"><i></i><i></i><i></i></button>
+<div class="prefs" id="prefs" hidden>
+  <label><span id="t-lang">Idioma</span>
+    <select id="lang">
+      <option value="pt">Português</option>
+      <option value="en">English</option>
+      <option value="es">Español</option>
+    </select>
+  </label>
+  <label><span id="t-voice">Voz</span>
+    <select id="voice"></select>
+  </label>
+  <label><span id="t-skin">Tema</span>
+    <select id="skin"></select>
+  </label>
+</div>
+
+
+<form class="own" id="ownf">
+  <label for="own" id="t-ownl">Ou escreva a sua situação, e o botão inventa uma desculpa só para ela:</label>
+  <div class="ownrow">
+    <div class="field">
+      <input id="own" maxlength="140" autocomplete="off">
+      <button id="mic" type="button" hidden><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="2" width="8" height="13" rx="4" fill="currentColor"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4M8 22h8" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg></button>
+    </div>
+  </div>
+  <div class="lvl"><span id="t-lvl">Credibilidade:</span><div class="lvlb" id="lvl" role="group"></div></div>
+  <p id="aimsg"></p>
+</form>
+
+<div class="stage">
+  <div class="machine">
+    <div class="box"><button id="go">Gerar desculpa</button></div>
+  </div>
+  <div class="bubble" aria-live="polite">
+    <p id="txt" class="wait"></p>
+    <div class="meter" id="meter" hidden>
+      <span id="mlabel"></span>
+      <div class="bar"><i id="mbar"></i></div>
+    </div>
+    <div class="row" id="acts" hidden>
+      <button class="btn" id="say" hidden><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg><span id="sayl">Ouvir desculpa</span></button>
+      <button class="btn" id="copy">Copiar desculpa</button>
+      <button class="btn" id="again">Outra!</button>
+    </div>
+    <p id="msg"></p>
+  </div>
+</div>
+
+<section>
+  <h2 id="t-hist">Últimas desculpas</h2>
+  <div class="panel"><ol id="hist"></ol></div>
+</section>
+<p class="credit"><span id="t-by">Feito por</span> Catarina, Helena e Nathália <svg width="18" height="16" viewBox="0 0 24 21" aria-hidden="true"><path d="M12 21 2.5 11.5A6 6 0 0 1 12 3.6a6 6 0 0 1 9.5 7.9z" fill="#e8344a"/></svg></p>
+</main>
+
+<script>
+{
+const L={
+pt:{
+ tts:"pt-BR",name:"português do Brasil",locale:"pt-BR",
+ ui:{title:"Botão da Desculpa",sub:"Escreva ou fale o problema, aperte o botão, salve sua pele.",lang:"Idioma",voice:"Voz",sits:"Situação",
+  ownl:"Qual é a situação? Escreva ou fale:",ph:"Ex: esqueci o aniversário da minha melhor amiga",
+  talk:"Falar",stop:"Parar",micAria:"Falar a situação",ai:"Desculpa sob medida",go:"Gerar desculpa",goAria:"Gerar desculpa",
+  wait:"Sua desculpa vai aparecer aqui. Escreva a situação e aperte o botão grande.",
+  cred:"Credibilidade",say:"Ouvir desculpa",copy:"Copiar desculpa",again:"Outra!",hist:"Últimas desculpas",histEmpty:"Aperte o botão para começar.",
+  count:n=>`${n} desculpas possíveis`,copied:"Copiada. Boa sorte!",copyFail:"Não deu para copiar. Selecione o texto e copie à mão.",
+  listening:"Estou ouvindo... fale a situação.",micNo:"Sem permissão para o microfone. Podem escrever a situação.",micFail:"O microfone não ligou. Tentem de novo.",
+  write:"Escreva a situação primeiro.",onlyClaude:"O botão só funciona com o app aberto no Claude.",
+  thinking:"Inventando a desculpa perfeita...",rate:"Muitas desculpas seguidas! Esperem um minutinho.",notGranted:"O Claude precisa de permissão para inventar desculpas.",
+  fail:"Não deu desta vez. Tentem de novo.",busy:"Parem o microfone antes de ouvir.",
+  voices:{airy:"Fada",buttery:"Mel",glassy:"Cristal",rounded:"Nuvem"}},
+ levels:["ninguém acredita","quase ninguém acredita","talvez a vovó acredite","pode colar","perigosamente convincente"]
+},
+en:{
+ tts:"en",name:"English",locale:"en-GB",
+ ui:{title:"The Excuse Button",sub:"Write or say the problem, press the button, save yourself.",lang:"Language",voice:"Voice",sits:"Situation",
+  ownl:"What's the situation? Write it or say it:",ph:"E.g. I forgot my best friend's birthday",
+  talk:"Speak",stop:"Stop",micAria:"Say the situation",ai:"Custom excuse",go:"Generate excuse",goAria:"Generate excuse",
+  wait:"Your excuse will appear here. Write the situation and press the big button.",
+  cred:"Believability",say:"Hear excuse",copy:"Copy excuse",again:"Another!",hist:"Latest excuses",histEmpty:"Press the button to start.",
+  count:n=>`${n} possible excuses`,copied:"Copied. Good luck!",copyFail:"Couldn't copy. Select the text and copy it by hand.",
+  listening:"I'm listening... say the situation.",micNo:"No microphone permission. You can type the situation.",micFail:"The microphone didn't start. Try again.",
+  write:"Write the situation first.",onlyClaude:"The button only works when the app is opened in Claude.",
+  thinking:"Making up the perfect excuse...",rate:"Too many excuses in a row! Wait a minute.",notGranted:"Claude needs permission to make up excuses.",
+  fail:"That didn't work. Try again.",busy:"Stop the microphone before listening.",
+  voices:{airy:"Fairy",buttery:"Honey",glassy:"Crystal",rounded:"Cloud"}},
+ levels:["nobody believes it","almost nobody believes it","maybe grandma believes it","it might work","dangerously convincing"]
+},
+es:{
+ tts:"es",name:"español",locale:"es-ES",
+ ui:{title:"El Botón de las Excusas",sub:"Escribe o di el problema, pulsa el botón, sálvate.",lang:"Idioma",voice:"Voz",sits:"Situación",
+  ownl:"¿Cuál es la situación? Escríbela o dila:",ph:"Ej: se me olvidó el cumpleaños de mi mejor amiga",
+  talk:"Hablar",stop:"Parar",micAria:"Decir la situación",ai:"Excusa a medida",go:"Generar excusa",goAria:"Generar excusa",
+  wait:"Tu excusa aparecerá aquí. Escribe la situación y pulsa el botón grande.",
+  cred:"Credibilidad",say:"Escuchar excusa",copy:"Copiar excusa",again:"¡Otra!",hist:"Últimas excusas",histEmpty:"Pulsa el botón para empezar.",
+  count:n=>`${n} excusas posibles`,copied:"Copiada. ¡Suerte!",copyFail:"No se pudo copiar. Selecciona el texto y cópialo a mano.",
+  listening:"Te escucho... di la situación.",micNo:"Sin permiso para el micrófono. Podéis escribir la situación.",micFail:"El micrófono no se encendió. Probad otra vez.",
+  write:"Escribe la situación primero.",onlyClaude:"El botón solo funciona con la app abierta en Claude.",
+  thinking:"Inventando la excusa perfecta...",rate:"¡Demasiadas excusas seguidas! Esperad un minuto.",notGranted:"Claude necesita permiso para inventar excusas.",
+  fail:"Esta vez no salió. Probad otra vez.",busy:"Parad el micrófono antes de escuchar.",
+  voices:{airy:"Hada",buttery:"Miel",glassy:"Cristal",rounded:"Nube"}},
+ levels:["nadie se lo cree","casi nadie se lo cree","quizás la abuela se lo crea","puede colar","peligrosamente convincente"]
+}};
+const CUTS=[10,30,55,80,101];
+const EX={
+ pt:["esqueci o aniversário da minha melhor amiga","não fiz a lição de casa","cheguei atrasado na escola","comi o último pedaço de bolo","esqueci de dar comida pro peixe","não arrumei meu quarto","perdi a chave de casa","dormi na aula de matemática","esqueci de responder a mensagem da minha mãe","quebrei o vaso da sala"],
+ en:["I forgot my best friend's birthday","I didn't do my homework","I was late for school","I ate the last piece of cake","I forgot to feed the fish","I didn't tidy my room","I lost my house key","I fell asleep in maths class","I forgot to answer my mum's message","I broke the vase in the living room"],
+ es:["se me olvidó el cumpleaños de mi mejor amiga","no hice los deberes","llegué tarde al colegio","me comí el último trozo de tarta","se me olvidó dar de comer al pez","no ordené mi habitación","perdí la llave de casa","me dormí en clase de mates","se me olvidó contestar el mensaje de mi madre","rompí el jarrón del salón"]};
+const TABHINT={pt:"Tab para usar",en:"Tab to use",es:"Tab para usar"};
+let exI=Math.floor(Math.random()*10);
+const ex=()=>EX[S.lang][exI%EX[S.lang].length];
+function newEx(){exI+=1+Math.floor(Math.random()*8);$("own").placeholder=`${ex()}   (${TABHINT[S.lang]})`}
+const VOICES=["airy","buttery","glassy","rounded"];
+
+const $=i=>document.getElementById(i);
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let S={last:"",hist:[],cur:"",score:0,lang:"pt",voice:"",lvl:"low",skin:"fofo",voice:""};
+const SKINS=["fofo","ceu","doces","urso","coco","escuro","jardim","pixel"];
+const SKN={pt:{t:"Tema",fofo:"Fofo",ceu:"Céu",doces:"Doces",urso:"Ursinho",coco:"Cocô",escuro:"Escuro",jardim:"Jardim",pixel:"Video game"},en:{t:"Theme",fofo:"Cute",ceu:"Sky",doces:"Sweets",urso:"Teddy bear",coco:"Poop",escuro:"Dark",jardim:"Garden",pixel:"Video game"},es:{t:"Tema",fofo:"Mono",ceu:"Cielo",doces:"Dulces",urso:"Osito",coco:"Caca",escuro:"Oscuro",jardim:"Jardín",pixel:"Videojuego"}};
+const LV={
+ low:{range:[0,30],how:"LOW believability: completely absurd and impossible, with magic, talking animals or crazy objects. Nobody could believe it."},
+ mid:{range:[35,65],how:"MEDIUM believability: strange and a bit exaggerated, with one silly twist, but it could almost have happened. Some people might believe it."},
+ high:{range:[70,95],how:"HIGH believability: realistic and convincing, something that really could happen in a kid's normal day, told with a small funny detail. Most adults would believe it."}};
+const LVN={pt:{t:"Credibilidade:",low:"Baixa",mid:"Média",high:"Alta"},en:{t:"Believability:",low:"Low",mid:"Medium",high:"High"},es:{t:"Credibilidad:",low:"Baja",mid:"Media",high:"Alta"}};
+const T=()=>L[S.lang].ui;
+
+function boot(d){
+  try{const p=JSON.parse(localStorage.getItem("desculpa-prefs")||"null");if(p){if(L[p.lang])S.lang=p.lang;if(typeof p.voice==="string")S.voice=p.voice;if(LV[p.lvl])S.lvl=p.lvl;if(SKINS.includes(p.skin))S.skin=p.skin}}catch(e){}
+  if(d&&typeof d.hist==="object"&&d.hist)S=Object.assign(S,d);
+  render();
+}
+function savePrefs(){try{localStorage.setItem("desculpa-prefs",JSON.stringify({lang:S.lang,voice:S.voice,lvl:S.lvl,skin:S.skin}))}catch(e){}}
+
+function render(){
+  const t=T(),D=L[S.lang];
+  document.documentElement.lang=D.locale;
+  for(const k of["title","sub","lang","voice","ownl","hist"])$("t-"+k).textContent=t[k];
+  $("lang").value=S.lang;
+  fillVoices();
+  $("t-by").textContent={pt:"Feito por",en:"Made by",es:"Hecho por"}[S.lang];
+  document.documentElement.dataset.skin=S.skin;
+  const sk=SKN[S.lang];$("t-skin").textContent=sk.t;
+  $("skin").innerHTML=SKINS.map(k=>`<option value="${k}">${esc(sk[k])}</option>`).join("");$("skin").value=S.skin;
+  const ln=LVN[S.lang];$("t-lvl").textContent=ln.t;$("lvl").setAttribute("aria-label",ln.t);
+  $("lvl").innerHTML=["low","mid","high"].map(k=>`<button type="button" data-l="${k}" aria-pressed="${k===S.lvl}">${ln[k]}</button>`).join("");
+  $("own").placeholder=`${ex()}   (${TABHINT[S.lang]})`;
+  $("mic").setAttribute("aria-label",listening?t.stop:t.micAria);$("mic").title=listening?t.stop:t.micAria;
+  $("go").textContent=t.go;$("go").setAttribute("aria-label",t.goAria);
+  $("sayl").textContent=speaking?t.stop:t.say;
+  $("copy").textContent=t.copy;$("again").textContent=t.again;
+  $("txt").textContent=S.cur||t.wait;
+  $("txt").classList.toggle("wait",!S.cur);
+  $("meter").hidden=$("acts").hidden=!S.cur;
+  if(S.cur){
+    const l=D.levels[CUTS.findIndex(c=>S.score<c)];
+    $("mlabel").textContent=`${t.cred}: ${S.score}%, ${l}`;
+    $("mbar").style.width=S.score+"%";
+  }
+  $("hist").innerHTML=S.hist.length?S.hist.map(h=>`<li>${esc(h)}</li>`).join(""):`<li class="empty">${esc(t.histEmpty)}</li>`;
+}
+
+let ac;
+function boing(){
+  try{
+    ac=ac||new (window.AudioContext||window.webkitAudioContext)();
+    const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime;
+    o.type="square";o.frequency.setValueAtTime(180,t);o.frequency.exponentialRampToValueAtTime(620,t+.15);
+    g.gain.setValueAtTime(.12,t);g.gain.exponentialRampToValueAtTime(.001,t+.25);
+    o.connect(g).connect(ac.destination);o.start(t);o.stop(t+.26);
+  }catch(e){}
+}
+
+const HEART=c=>`<svg viewBox="0 0 24 22"><path d="M12 21 2.6 11.7A5.9 5.9 0 0 1 12 4a5.9 5.9 0 0 1 9.4 7.7z" fill="${c}"/></svg>`;
+const STAR=c=>`<svg viewBox="0 0 24 24"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z" fill="${c}"/></svg>`;
+const HC=["#ff8db0","#ffb3cf","#ff6f9f","#f7a8d8"],SC=["#ffd166","#c9b3ff","#ffc8dc","#ffd166"];
+{
+  const r=(a,b)=>a+Math.random()*(b-a);
+  const SPOTS=[[6,2,26,0],[15,7,14,1],[82,1.5,18,1],[79,13,22,0],[2,24,20,1],[97,19,28,0],[4,46,16,1],[31,45,26,0],[1,62,22,0],[34,66,14,1],[45,36,18,1],[97,49,16,1],[95,66,26,0],[44,74,20,0],[2,86,18,1],[80,93,24,0],[90,95,16,1],[25,96,14,1]];
+  $("deco").innerHTML=SPOTS.map(([x,y,sz,st])=>`<span class="${st?"tw":""}" style="left:${x}%;top:${y}%;width:${sz}px;height:${sz}px;--t:${r(3,7).toFixed(1)}s;--t2:${r(1.8,3.6).toFixed(1)}s;--d:-${r(0,6).toFixed(1)}s">${st?STAR(pick(SC)):HEART(pick(HC))}</span>`).join("");
+}
+function burst(){
+  if(S.skin!=="fofo"||matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+  const b=$("go").getBoundingClientRect(),x=b.left+b.width/2,y=b.top+b.height/2;
+  for(let i=0;i<14;i++){
+    const e=document.createElement("i"),a=Math.PI*2*i/14+Math.random()*.4,d=90+Math.random()*80;
+    e.className="bit";e.style.left=x+"px";e.style.top=y+"px";
+    e.style.setProperty("--dx",(Math.cos(a)*d).toFixed(0)+"px");e.style.setProperty("--dy",(Math.sin(a)*d-30).toFixed(0)+"px");e.style.setProperty("--r",(Math.random()*120-60).toFixed(0)+"deg");
+    e.innerHTML=i%3?HEART(pick(HC)):STAR(pick(SC));
+    document.body.appendChild(e);setTimeout(()=>e.remove(),950);
+  }
+}
+
+function show(e,score){
+  e=e.trim();if(!/[.!?]$/.test(e))e+=".";
+  S.cur=e;S.score=score;
+  S.hist=[e].concat(S.hist).slice(0,5);
+  render();
+  const t=$("txt");t.classList.remove("pop");void t.offsetWidth;t.classList.add("pop");
+  $("msg").textContent="";
+  boing();burst();
+
+}
+
+$("go").addEventListener("click",()=>$("ownf").requestSubmit());
+$("again").addEventListener("click",()=>{if(S.last)ask(S.last)});
+document.addEventListener("keydown",e=>{if(e.code==="Space"&&e.target===document.body){e.preventDefault();$("go").classList.add("down");$("ownf").requestSubmit();setTimeout(()=>$("go").classList.remove("down"),120)}});
+$("lang").addEventListener("change",e=>{S.lang=e.target.value;savePrefs();render()});
+$("voice").addEventListener("change",e=>{S.voice=e.target.value;savePrefs()});
+$("skin").addEventListener("change",e=>{S.skin=e.target.value;savePrefs();render()});
+$("lvl").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;S.lvl=b.dataset.l;savePrefs();render()});
+$("copy").addEventListener("click",async()=>{
+  try{await navigator.clipboard.writeText(S.cur);$("msg").textContent=T().copied}
+  catch(e){$("msg").textContent=T().copyFail}
+});
+
+function openMenu(on){$("prefs").hidden=!on;$("menu").setAttribute("aria-expanded",on)}
+$("menu").addEventListener("click",e=>{e.stopPropagation();openMenu($("prefs").hidden)});
+document.addEventListener("click",e=>{if(!$("prefs").hidden&&!e.target.closest("#prefs"))openMenu(false)});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("prefs").hidden){openMenu(false);$("menu").focus()}});
+
+// ---- Free site version: everything below runs in the browser, no Claude needed ----
+const touch=matchMedia("(pointer: coarse)").matches;
+const KBMIC={pt:"No celular, toque no microfone do teclado para falar.",en:"On a phone, tap the microphone on your keyboard to speak.",es:"En el móvil, toca el micrófono del teclado para hablar."};
+const SRLANG={pt:"pt-BR",en:"en-GB",es:"es-ES"};
+
+// Microphone: the browser's own speech recognition (Chrome, Edge, Android, some Safari)
+let rec=null,base="",listening=false;
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+if(SR||touch)$("mic").hidden=false;
+function setMic(on){listening=on;$("mic").classList.toggle("on",on);$("mic").setAttribute("aria-label",on?T().stop:T().micAria);$("mic").title=on?T().stop:T().micAria;if(on)$("aimsg").textContent=T().listening;else if($("aimsg").textContent===T().listening)$("aimsg").textContent=""}
+$("mic").addEventListener("click",()=>{
+  if(!SR){$("own").focus();$("aimsg").textContent=KBMIC[S.lang];return}
+  if(listening){rec?.stop();return}
+  base=$("own").value.trim();
+  try{
+    rec=new SR();rec.lang=SRLANG[S.lang];rec.interimResults=true;rec.continuous=false;
+    rec.onresult=ev=>{let fin="",tmp="";for(const r of ev.results){if(r.isFinal)fin+=r[0].transcript;else tmp+=r[0].transcript}$("own").value=[base,fin,tmp].filter(Boolean).join(" ").trim()};
+    rec.onend=()=>{base=$("own").value.trim();setMic(false)};
+    rec.onerror=ev=>{setMic(false);$("aimsg").textContent=ev.error==="not-allowed"||ev.error==="service-not-allowed"?(touch?KBMIC[S.lang]:T().micNo):T().micFail};
+    rec.start();setMic(true);
+  }catch(e){setMic(false);$("aimsg").textContent=touch?KBMIC[S.lang]:T().micFail}
+});
+
+// Voice: the device's own voices, filtered by language
+let speaking=false;
+const syn=window.speechSynthesis;
+function setSay(on){speaking=on;$("say").classList.toggle("on",on);$("sayl").textContent=on?T().stop:T().say}
+const AUTO={pt:"Automática",en:"Automatic",es:"Automática"};
+function fillVoices(){
+  const list=(syn?.getVoices()||[]).filter(v=>v.lang.toLowerCase().startsWith(S.lang));
+  $("voice").innerHTML=`<option value="">${AUTO[S.lang]}</option>`+list.map(v=>`<option value="${esc(v.name)}">${esc(v.name.replace(/\s*\(.*\)$/,""))}</option>`).join("");
+  $("voice").value=list.some(v=>v.name===S.voice)?S.voice:"";
+}
+if(syn){$("say").hidden=false;syn.onvoiceschanged=fillVoices}
+$("say").addEventListener("click",()=>{
+  if(!syn)return;
+  if(speaking){syn.cancel();setSay(false);return}
+  if(!S.cur)return;
+  syn.cancel();
+  const u=new SpeechSynthesisUtterance(S.cur);u.lang=L[S.lang].locale;
+  const v=syn.getVoices().find(x=>x.name===S.voice);if(v)u.voice=v;
+  u.onend=u.onerror=()=>setSay(false);setSay(true);syn.speak(u);
+});
+
+// Excuse maker: pieces joined at random, by language and believability
+const X={
+pt:{
+ open:["Eu sei, {s}. Acontece que {c}","Tá bom, {s}. Mas foi porque {c}","Olha, sobre \"{s}\"... é que {c}","Sim, {s}. Deixa eu explicar: {c}","Antes que você brigue: {s}, sim. Mas {c}","Ok, {s}. Você não vai acreditar, mas {c}"],
+ frame:["Últimas notícias!","Atenção, isso é sério.","Prepare-se, a história é longa.","Testemunhas confirmam tudo."],
+ low:{who:["um pombo com plano de negócios","minha avó, que na verdade é DJ famosa","uma meia que ganhou consciência","um hamster campeão de xadrez","um pinguim de intercâmbio","a mascote da escola","um polvo advogado","um mago de férias","um esquilo ladrão profissional","uma banana amaldiçoada","um peixinho dourado muito ambicioso","a geladeira, que agora canta ópera","um papagaio que só fala em charadas","um super-herói que perdeu a capa","uma nuvem que me seguiu até em casa","um robô aspirador com sentimentos","um dinossauro do museu","um pirata aposentado","uma lhama candidata a prefeita","o meu reflexo no espelho","um unicórnio sem carteira de motorista","uma pizza que fugiu do forno","um caracol campeão de corrida","um fantasma muito tímido","um pato com crachá de segurança","uma tartaruga influenciadora digital","um gato invisível","um sapo que jura ser príncipe","o vento, que estava de mau humor","um alienígena que só queria Wi-Fi"],
+  did:["me desafiou para uma batalha de dança","trancou minha mochila num cofre","trocou meus sapatos por duas bananas","me contratou como guarda-costas","transformou meu caderno em panqueca","sequestrou meu travesseiro e pediu resgate em biscoitos","me convenceu a participar de um programa de culinária","escondeu todas as minhas meias no congelador","me levou num balão até a cidade vizinha","fez meu celular virar um sapo","me fez jurar segredo por três horas","começou uma eleição no meu quarto","apagou a pessoa errada com uma borracha mágica","encheu a banheira de espuma até o teto","colou meu pé no chão com chiclete","me inscreveu nas Olimpíadas de cochilo","pintou meu quarto de bolinhas","me ensinou a falar com as plantas","usou minha lição como mapa do tesouro","ligou a máquina do tempo, que só volta 4 minutos","me desafiou num campeonato de caretas","fez uma festa surpresa no meu banheiro","me pediu ajuda para fugir da lua","desligou a gravidade por dez minutos","me prendeu numa caixa de sapato muito confortável"],
+  end:["e eu não podia dizer não.","no meio de uma tempestade de granizo.","e ainda me cobrou pelo passeio.","e agora a gente é melhor amigo.","e tudo isso antes do café da manhã.","e a polícia dos patos confirmou.","e saiu no jornal da cidade.","e depois sumiu numa nuvem de purpurina.","e eu ainda estou tentando entender.","e a culpa, sinceramente, não é minha.","e as únicas testemunhas eram formigas.","e quando acabou já era quinta-feira.","e eu ganhei uma medalha de participação.","e o diretor da escola aplaudiu de pé.","enquanto tocava a música do Jornal Nacional."]},
+ mid:{who:["meu vizinho","o motorista do ônibus","minha prima","uma gaivota","o gato da vizinha","meu irmão mais novo","o carteiro","um cachorro que eu nem conheço","minha tia","o porteiro do prédio","um grupo de turistas","o técnico da internet","minha avó","um pombo bem decidido","a professora de educação física","o dono da padaria","um esquilo","o síndico","meu melhor amigo","o vizinho do andar de cima"],
+  did:["levou minha mochila por engano","me trancou no banheiro sem querer","começou uma conversa de duas horas sobre tomates","derrubou suco em tudo","pediu ajuda para achar a dentadura","me mostrou 300 fotos das férias","escondeu a chave de casa e esqueceu onde","fechou a rua para um desfile de cachorros","roubou meu sanduíche e saiu correndo","me pediu para ensaiar uma peça de teatro com ele","sentou no meu celular","fez o ônibus dar a volta pelo caminho mais longo","me deu uma aula de tricô que eu não pedi","bloqueou a porta com uma pilha de caixas","me fez ajudar a procurar um papagaio fugido","disparou o alarme de incêndio fazendo pipoca","jogou meu caderno no telhado sem querer","me chamou para provar 12 sabores de sorvete","confundiu minha lição com papel de embrulho","me fez segurar a escada por meia hora"],
+  end:["e eu fiquei sem graça de dizer não.","e quando vi já era tarde.","e foi bem mais demorado do que parecia.","e eu tenho uma foto, mas está borrada.","e ninguém acreditou em mim também.","e eu juro que tentei sair antes.","e acabou virando uma história engraçada.","e eu ainda estou meio confuso.","e no final todo mundo riu, menos eu.","e eu só consegui escapar agora.","e quase deu tudo certo.","e foi o dia mais estranho da semana.","e eu prometo que não vai se repetir.","e eu fiquei com cheiro de pipoca o dia todo.","e eu nem sei como terminou."]},
+ high:{why:["meu celular descarregou e eu só vi agora","o ônibus passou mais cedo e eu tive que ir a pé","acabou a luz e o despertador não tocou","meu irmão pegou meu carregador sem avisar","eu estava com dor de barriga","minha mãe mudou os planos de última hora","eu confundi o dia","chegaram umas visitas surpresa lá em casa","o Wi-Fi caiu a tarde inteira","eu fiquei preso na fila da padaria","choveu muito e a rua alagou","meu cachorro fugiu e a gente teve que procurar","eu esqueci a senha e fiquei bloqueado","o zíper da mochila quebrou e caiu tudo","o grupo da turma tinha 400 mensagens e a sua se perdeu","eu tive consulta no dentista","eu dormi no sofá sem querer","meu pai precisou de ajuda para montar um móvel","o elevador do prédio quebrou","eu derrubei suco no caderno e tive que secar"],
+  end:["Desculpa mesmo.","Não vai acontecer de novo.","Foi um dia daqueles.","Juro que eu ia fazer.","Posso compensar amanhã?","Eu fiquei bem chateado.","Foi mal, de verdade.","Agora já está tudo resolvido.","E ainda pisei numa poça no caminho.","E para completar, acabou o pão.","Até meu cachorro ficou com pena de mim.","Minha avó diz que foi a lua cheia."]}
+},
+en:{
+ open:["I know, {s}. The thing is, {c}","Okay, {s}. But only because {c}","Look, about \"{s}\"... {c}","Yes, {s}. Let me explain: {c}","Before you get cross: {s}, yes. But {c}","Right, {s}. You won't believe it, but {c}"],
+ frame:["Breaking news!","Listen, this is serious.","Brace yourself, it's a long story.","Witnesses confirm everything."],
+ low:{who:["a pigeon with a business plan","my grandma, who is secretly a famous DJ","a sock that became self-aware","a chess-champion hamster","a penguin exchange student","the school mascot","an octopus lawyer","a wizard on holiday","a professional squirrel thief","a cursed banana","a very ambitious goldfish","the fridge, which now sings opera","a parrot that only speaks in riddles","a superhero who lost their cape","a cloud that followed me home","a robot vacuum with feelings","a dinosaur from the museum","a retired pirate","a llama running for mayor","my own reflection in the mirror","a unicorn with no driving licence","a pizza that escaped the oven","a racing-champion snail","a very shy ghost","a duck with a security badge","a tortoise influencer","an invisible cat","a frog who swears he is a prince","the wind, which was in a bad mood","an alien who only wanted the Wi-Fi"],
+  did:["challenged me to a dance battle","locked my backpack in a safe","swapped my shoes for two bananas","hired me as a bodyguard","turned my notebook into a pancake","kidnapped my pillow and asked for a ransom in biscuits","talked me into joining a cooking show","hid all my socks in the freezer","took me in a hot-air balloon to the next town","turned my phone into a frog","made me swear secrecy for three hours","started an election in my bedroom","rubbed out the wrong person with a magic eraser","filled the bath with bubbles up to the ceiling","glued my foot to the floor with chewing gum","signed me up for the Napping Olympics","painted polka dots all over my room","taught me to talk to plants","used my homework as a treasure map","switched on the time machine, which only goes back 4 minutes","challenged me to a funny-face contest","threw a surprise party in my bathroom","asked me to help them escape the moon","switched gravity off for ten minutes","trapped me in a very comfortable shoebox"],
+  end:["and I couldn't say no.","in the middle of a hailstorm.","and then charged me for the ride.","and now we're best friends.","and all of that before breakfast.","and the duck police confirmed it.","and it was in the local paper.","and then vanished in a cloud of glitter.","and I'm still trying to understand it.","and honestly, it's not my fault.","and the only witnesses were ants.","and when it ended it was already Thursday.","and I got a participation medal.","and the head teacher gave a standing ovation.","while a marching band played in the background."]},
+ mid:{who:["my neighbour","the bus driver","my cousin","a seagull","the neighbour's cat","my little brother","the postman","a dog I don't even know","my aunt","the caretaker","a group of tourists","the internet repair person","my grandma","a very determined pigeon","the PE teacher","the baker","a squirrel","the building manager","my best friend","the upstairs neighbour"],
+  did:["took my backpack by mistake","locked me in the bathroom by accident","started a two-hour conversation about tomatoes","spilled juice on everything","asked me to help find their false teeth","showed me 300 holiday photos","hid the house key and forgot where","closed the street for a dog parade","stole my sandwich and ran off","asked me to rehearse a play with them","sat on my phone","made the bus take the longest way round","gave me a knitting lesson I didn't ask for","blocked the door with a pile of boxes","made me help look for an escaped parrot","set off the fire alarm making popcorn","threw my notebook onto the roof by accident","invited me to taste 12 flavours of ice cream","mistook my homework for wrapping paper","made me hold the ladder for half an hour"],
+  end:["and I felt too awkward to say no.","and by then it was too late.","and it took much longer than it looked.","and I have a photo, but it's blurry.","and nobody believed me either.","and I swear I tried to leave earlier.","and it turned into a funny story.","and I'm still a bit confused.","and in the end everyone laughed except me.","and I only just escaped.","and it almost worked out.","and it was the strangest day of the week.","and I promise it won't happen again.","and I smelled of popcorn all day.","and I'm not even sure how it ended."]},
+ high:{why:["my phone died and I only just saw it","the bus came early and I had to walk","there was a power cut and my alarm didn't go off","my brother took my charger without asking","I had a stomach ache","my mum changed plans at the last minute","I mixed up the days","we had surprise visitors at home","the Wi-Fi was down all afternoon","I got stuck in the queue at the shop","it rained so hard the street flooded","my dog escaped and we had to look for him","I forgot my password and got locked out","the zip on my bag broke and everything fell out","the class group chat had 400 messages and yours got lost","I had a dentist appointment","I fell asleep on the sofa by accident","my dad needed help building some furniture","the lift in our building broke","I spilled juice on my notebook and had to dry it"],
+  end:["I'm really sorry.","It won't happen again.","It was one of those days.","I promise I was going to do it.","Can I make it up to you tomorrow?","I was quite upset about it.","My bad, honestly.","It's all sorted now.","And I stepped in a puddle on the way.","And to top it off, we ran out of bread.","Even my dog felt sorry for me.","My grandma says it was the full moon."]}
+},
+es:{
+ open:["Ya lo sé, {s}. Lo que pasa es que {c}","Vale, {s}. Pero fue porque {c}","Mira, sobre \"{s}\"... es que {c}","Sí, {s}. Déjame explicarte: {c}","Antes de que te enfades: {s}, sí. Pero {c}","Bueno, {s}. No te lo vas a creer, pero {c}"],
+ frame:["¡Última hora!","Atención, esto es serio.","Prepárate, la historia es larga.","Los testigos lo confirman todo."],
+ low:{who:["una paloma con un plan de negocios","mi abuela, que en secreto es DJ famosa","un calcetín que cobró conciencia","un hámster campeón de ajedrez","un pingüino de intercambio","la mascota del colegio","un pulpo abogado","un mago de vacaciones","una ardilla ladrona profesional","un plátano maldito","un pez dorado muy ambicioso","la nevera, que ahora canta ópera","un loro que solo habla en adivinanzas","un superhéroe que perdió la capa","una nube que me siguió hasta casa","un robot aspirador con sentimientos","un dinosaurio del museo","un pirata jubilado","una llama que se presenta a alcaldesa","mi propio reflejo en el espejo","un unicornio sin carné de conducir","una pizza que se escapó del horno","un caracol campeón de carreras","un fantasma muy tímido","un pato con placa de seguridad","una tortuga influencer","un gato invisible","una rana que jura que es un príncipe","el viento, que estaba de mal humor","un extraterrestre que solo quería el wifi"],
+  did:["me retó a una batalla de baile","encerró mi mochila en una caja fuerte","cambió mis zapatos por dos plátanos","me contrató como guardaespaldas","convirtió mi cuaderno en una tortita","secuestró mi almohada y pidió un rescate en galletas","me convenció para salir en un concurso de cocina","escondió todos mis calcetines en el congelador","me llevó en globo hasta el pueblo de al lado","convirtió mi móvil en una rana","me hizo jurar silencio durante tres horas","organizó unas elecciones en mi habitación","borró a la persona equivocada con una goma mágica","llenó la bañera de espuma hasta el techo","me pegó el pie al suelo con chicle","me apuntó a las Olimpiadas de la siesta","pintó mi habitación de lunares","me enseñó a hablar con las plantas","usó mis deberes como mapa del tesoro","encendió la máquina del tiempo, que solo vuelve 4 minutos","me retó a un concurso de muecas","hizo una fiesta sorpresa en mi baño","me pidió ayuda para escapar de la luna","apagó la gravedad durante diez minutos","me encerró en una caja de zapatos muy cómoda"],
+  end:["y no podía decir que no.","en medio de una tormenta de granizo.","y encima me cobró el viaje.","y ahora somos mejores amigos.","y todo eso antes del desayuno.","y la policía de los patos lo confirmó.","y salió en el periódico de la ciudad.","y luego desapareció en una nube de purpurina.","y todavía estoy intentando entenderlo.","y la verdad, no es culpa mía.","y los únicos testigos eran hormigas.","y cuando terminó ya era jueves.","y me dieron una medalla por participar.","y el director del colegio aplaudió de pie.","mientras sonaba una banda de música."]},
+ mid:{who:["mi vecino","el conductor del autobús","mi prima","una gaviota","el gato de la vecina","mi hermano pequeño","el cartero","un perro que ni conozco","mi tía","el conserje","un grupo de turistas","el técnico de internet","mi abuela","una paloma muy decidida","el profe de educación física","el panadero","una ardilla","el presidente de la comunidad","mi mejor amigo","el vecino de arriba"],
+  did:["se llevó mi mochila por error","me encerró en el baño sin querer","empezó una conversación de dos horas sobre tomates","tiró zumo por todas partes","me pidió ayuda para encontrar su dentadura","me enseñó 300 fotos de sus vacaciones","escondió la llave de casa y olvidó dónde","cortó la calle para un desfile de perros","me robó el bocadillo y salió corriendo","me pidió que ensayara una obra de teatro con él","se sentó encima de mi móvil","hizo que el autobús diera la vuelta más larga","me dio una clase de punto que no pedí","bloqueó la puerta con un montón de cajas","me hizo ayudar a buscar un loro escapado","hizo saltar la alarma de incendios haciendo palomitas","tiró mi cuaderno al tejado sin querer","me invitó a probar 12 sabores de helado","confundió mis deberes con papel de regalo","me hizo sujetar la escalera media hora"],
+  end:["y me dio vergüenza decir que no.","y cuando me di cuenta ya era tarde.","y tardó mucho más de lo que parecía.","y tengo una foto, pero salió borrosa.","y nadie me creyó tampoco.","y te juro que intenté irme antes.","y acabó siendo una historia graciosa.","y todavía estoy un poco confundido.","y al final todos se rieron menos yo.","y acabo de escaparme ahora.","y casi sale bien.","y fue el día más raro de la semana.","y te prometo que no volverá a pasar.","y olí a palomitas todo el día.","y ni sé cómo terminó."]},
+ high:{why:["se me acabó la batería y lo acabo de ver","el autobús pasó antes y tuve que ir andando","se fue la luz y no sonó el despertador","mi hermano cogió mi cargador sin avisar","me dolía la tripa","mi madre cambió los planes en el último momento","me confundí de día","vinieron visitas sorpresa a casa","se cayó el wifi toda la tarde","me quedé atrapado en la cola de la tienda","llovió tanto que se inundó la calle","mi perro se escapó y tuvimos que buscarlo","olvidé la contraseña y me bloqueé","se rompió la cremallera de la mochila y se cayó todo","el grupo de clase tenía 400 mensajes y el tuyo se perdió","tenía cita con el dentista","me quedé dormido en el sofá sin querer","mi padre necesitaba ayuda para montar un mueble","se estropeó el ascensor del edificio","se me cayó zumo en el cuaderno y tuve que secarlo"],
+  end:["Lo siento mucho.","No volverá a pasar.","Fue uno de esos días.","Te prometo que lo iba a hacer.","¿Te lo compenso mañana?","Me sentó fatal.","Perdona, de verdad.","Ya está todo solucionado.","Y encima pisé un charco por el camino.","Y para colmo, se acabó el pan.","Hasta mi perro me tuvo pena.","Mi abuela dice que fue la luna llena."]}
+}};
+const used=new Set();
+function fresh(arr,key){
+  const free=arr.filter(x=>!used.has(key+x));
+  const v=pick(free.length?free:arr);
+  used.add(key+v);if(used.size>160)used.clear();
+  return v;
+}
+function makeExcuse(sit){
+  const D=X[S.lang];
+  const s=sit.replace(/[.!?…\s]+$/,"");
+  const sl=s.charAt(0).toLowerCase()+s.slice(1);
+  let core;
+  if(S.lvl==="high"){
+    core=`${fresh(D.high.why,"hw")}. ${fresh(D.high.end,"he")}`;
+  }else{
+    const P=S.lvl==="low"?D.low:D.mid,k=S.lvl;
+    core=`${fresh(P.who,k+"w")} ${fresh(P.did,k+"d")}, ${fresh(P.end,k+"e")}`;
+  }
+  let out=pick(D.open).replace("{s}",sl).replace("{c}",core);
+  out=out.replace(/((?<!\.)\.\s+)([a-záéíóúâêôãõàçñ])/g,(m,a,b)=>a+b.toUpperCase());
+  if(S.lvl==="low"&&Math.random()<.3)out=pick(D.frame)+" "+out;
+  return out;
+}
+
+$("ownf").addEventListener("submit",e=>{
+  e.preventDefault();
+  const sit=$("own").value.trim();
+  if(!sit){$("aimsg").textContent=T().write;$("own").focus();return}
+  ask(sit,true);
+});
+function ask(sit,fromBox){
+  const [lo,hi]=LV[S.lvl].range;
+  S.last=sit;
+  show(makeExcuse(sit),lo+Math.floor(Math.random()*(hi-lo+1)));
+  $("aimsg").textContent="";
+  if(fromBox){$("own").value="";base="";newEx()}
+}
+
+boot({});
+}
+</script>
+</body>
+</html>

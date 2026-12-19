@@ -569,6 +569,11 @@ function makeExcuse(sit){
   return out;
 }
 
+$("own").addEventListener("keydown",e=>{
+  if(e.key!=="Tab"||e.shiftKey)return;
+  const v=$("own").value,x=ex();
+  if(v!==x&&x.toLowerCase().startsWith(v.toLowerCase())){e.preventDefault();$("own").value=x;base=x}
+});
 $("ownf").addEventListener("submit",e=>{
   e.preventDefault();
   const sit=$("own").value.trim();
